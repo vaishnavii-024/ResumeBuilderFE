@@ -1,0 +1,23 @@
+10 IMPORTANT HTTP STATUS CODES
+
+Code          Name            Meaning
+
+200            OK            Request successful.
+
+201           Created        New data created successfully.
+
+204           No Content     Request successful, no response body.
+
+400           Bad Request    Invalid request from client.
+
+401          Unauthorized     Authentication required or invalid.
+
+403          Forbidden          Access denied.
+
+404          Not Found            Requested resource not found.
+
+405          Method Not Allowed     HTTP method is not allowed.
+
+500           Internal Server Error   Unexpected server-side error.
+
+503           Service Unavailable        Server is temporarily unavailable.
